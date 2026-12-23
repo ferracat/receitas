@@ -1,6 +1,6 @@
 # Receitas
 
-Coleção pessoal de receitas caseiras. Cada receita é uma ficha HTML numa pasta numerada. O `README.md` é o índice.
+Coleção pessoal de receitas caseiras. Cada receita é uma ficha HTML numa pasta numerada. O `README.md` é o índice no GitHub. O `index.html` é a página inicial do GitHub Pages.
 
 Escreve sempre em português de Portugal.
 
@@ -9,14 +9,17 @@ Escreve sempre em português de Portugal.
 ```
 README.md
 AGENTS.md
+index.html
+.nojekyll
 01-bolo_chocolate/
   01-bolo_chocolate.html
-  bolo-beterraba.jpg
+  bolo-chocolate.jpg
 02-bolo_maçã/
   02-bolo_maçã.html
 ```
 
-- As pastas ficam na raiz. A separação entre doces e salgados existe só no `README.md`.
+- As pastas ficam na raiz. A separação entre doces e salgados existe nos índices.
+- Mantém o `.nojekyll` na raiz para o GitHub Pages servir o `index.html` e as fichas sem Jekyll.
 - Nome da pasta e do HTML: `NN-nome_da_receita`, com número de dois dígitos e palavras ligadas por `_`.
 - O próximo número é o maior existente mais um. A numeração é global, não reinicia por categoria.
 - Fotografias e outros ficheiros da receita ficam na mesma pasta que o HTML.
@@ -28,7 +31,7 @@ AGENTS.md
 2. Cria a pasta e o HTML com o número seguinte.
 3. Preenche título, meta, ingredientes, preparação e notas a partir do que o utilizador deu. Não inventes ingredientes nem passos.
 4. Se não houver fotografia, deixa o espaço reservado como em `02-bolo_maçã/02-bolo_maçã.html`.
-5. Atualiza o `README.md`: acrescenta a linha na tabela de Doces ou de Salgados, com link relativo para o HTML.
+5. Atualiza o `README.md` e o `index.html`: acrescenta a receita na secção de Doces ou de Salgados, com a mesma duração e dificuldade.
 
 ## Ficha HTML
 
@@ -39,7 +42,9 @@ AGENTS.md
 - Notas no bloco `.notes`, quando houver ajustes, avisos ou truques.
 - Quantidades com unidade clara. Intervalos com travessão (`40–55 min`).
 
-## README.md
+## Índices
+
+O `README.md` e o `index.html` listam as mesmas receitas, nas mesmas categorias e com os mesmos valores.
 
 Mantém duas secções, **Doces** e **Salgados**, cada uma com esta tabela:
 
@@ -47,9 +52,12 @@ Mantém duas secções, **Doces** e **Salgados**, cada uma com esta tabela:
 |---|---------|---------|-------------|
 
 - `#` é o número da pasta (`01`, `02`, …).
-- `Receita` é o título da ficha, com link para o HTML.
+- `Receita` é o título da ficha.
+- No `README.md`, o link aponta para a página publicada: `https://ferracat.github.io/receitas/NN-nome_da_receita/NN-nome_da_receita.html`.
+- No `index.html`, o link é relativo: `NN-nome_da_receita/NN-nome_da_receita.html`.
 - Se uma categoria estiver vazia, deixa uma frase a dizê-lo. Quando entrar a primeira receita, substitui a frase pela tabela.
 - A duração e a dificuldade do índice podem ser estimadas. Na ficha, usa os tempos que a receita indicar.
+- O `index.html` copia o estilo das fichas: `lang="pt-PT"`, CSS embutido, cabeçalho e cartões.
 
 ## Duração e dificuldade
 

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Receitas</title>
+  <style>
+    body {
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      color: #2b2625;
+      line-height: 1.5;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 16px;
+      background: #ffffff;
+    }
+
+    header {
+      border-bottom: 3px solid #6b4a32;
+      padding-bottom: 12px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      color: #4a3224;
+    }
+
+    .meta {
+      margin-top: 6px;
+      font-size: 13px;
+      color: #665c5a;
+    }
+
+    .card {
+      background: #faf7f4;
+      border: 1px solid #e6ddd4;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 18px;
+      color: #4a3224;
+      border-bottom: 1px solid #e6ddd4;
+      padding-bottom: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 8px 6px;
+      border-bottom: 1px solid #e6ddd4;
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 13px;
+      color: #665c5a;
+      font-weight: 600;
+    }
+
+    th:nth-child(3),
+    th:nth-child(4),
+    td:nth-child(3),
+    td:nth-child(4) {
+      white-space: nowrap;
+    }
+
+    @media (max-width: 520px) {
+      th, td {
+        padding: 8px 4px;
+        font-size: 14px;
+      }
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    a {
+      color: #6b4a32;
+    }
+
+    .empty {
+      margin: 0;
+      color: #665c5a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Receitas</h1>
+    <div class="meta">Coleção de receitas caseiras</div>
+  </header>
+
+  <section class="card">
+    <h2>Doces</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Receita</th>
+          <th>Duração</th>
+          <th>Dificuldade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>01</td>
+          <td><a href="01-bolo_chocolate/01-bolo_chocolate.html">Bolo de Chocolate molhadinho (c/ beterraba)</a></td>
+          <td>~2 h 15 min</td>
+          <td>Média</td>
+        </tr>
+        <tr>
+          <td>02</td>
+          <td><a href="02-bolo_maçã/02-bolo_maçã.html">Bolo de Maçã e Farinha de Amêndoa</a></td>
+          <td>~1 h 30 min</td>
+          <td>Fácil</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Salgados</h2>
+    <p class="empty">Ainda não há receitas nesta categoria.</p>
+  </section>
+</body>
+</html>
